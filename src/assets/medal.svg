@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 200" fill="none">
+<defs>
+<linearGradient id="silver" x1="0" x2="1" y1="0" y2="0.85">
+<stop stop-color="#7e989d"/><stop offset=".27" stop-color="#ffffff"/><stop offset=".51" stop-color="#9aabb2"/><stop offset=".74" stop-color="#f7feff"/><stop offset="1" stop-color="#668189"/>
+</linearGradient>
+<linearGradient id="ribbon" x1="0" x2="0.3" y1="0" y2="1"><stop stop-color="#365b30"/><stop offset="1" stop-color="#caff77"/></linearGradient>
+<radialGradient id="coin" cx=".36" cy=".2" r=".9"><stop stop-color="#40555b"/><stop offset=".64" stop-color="#182729"/><stop offset="1" stop-color="#0d161b"/></radialGradient>
+</defs>
+<circle cx="115" cy="86" r="82" stroke="#a7ceb7" stroke-dasharray="1.5 5" opacity=".48"/>
+<path d="M78 117L45 186L72 177L86 198L115 125L144 198L158 177L185 186L152 117Z" fill="url(#ribbon)"/>
+<path d="M92 125L65 179M104 131L81 188M138 125L165 179M126 131L149 188" stroke="#e3ffcc" opacity=".5"/>
+<circle cx="115" cy="86" r="70" fill="#52666d"/>
+<circle cx="115" cy="83" r="70" fill="url(#silver)"/>
+<circle cx="115" cy="83" r="65" stroke="#4f686f" stroke-width="2" stroke-dasharray="1 2"/>
+<circle cx="115" cy="83" r="61" fill="url(#coin)" stroke="#f5feff"/>
+<circle cx="115" cy="83" r="57" stroke="url(#silver)" stroke-opacity=".5"/>
+<path d="M115 35l2.6 5.6 6 .6-4.5 4.2 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.2 6-.6Z" fill="#c3f98b"/>
+<path d="M98 68Q101 56 115 56C133 56 138 73 123 85L106 99H133V107H97V99L117 81C127 72 125 63 115 63Q107 63 105 71Z" fill="url(#silver)"/>
+<g fill="url(#silver)">
+<g transform="">
+<path d="M112 126Q63 112 78 62" fill="none" stroke="#becfd2" stroke-width="1.3"/>
+<path d="M77 70Q74 57 85 51Q86 63 77 70M75 84Q65 79 68 67Q77 75 75 84M76 89Q76 76 86 73Q85 84 76 89M79 101Q68 99 66 87Q77 90 79 101M82 105Q78 95 87 88Q90 99 82 105M90 115Q76 116 73 106Q85 105 90 115M96 118Q86 114 90 103Q99 110 96 118M105 124Q94 132 84 121Q96 118 105 124"/>
+</g><g transform="translate(230 0) scale(-1 1)">
+<path d="M112 126Q63 112 78 62" fill="none" stroke="#becfd2" stroke-width="1.3"/>
+<path d="M77 70Q74 57 85 51Q86 63 77 70M75 84Q65 79 68 67Q77 75 75 84M76 89Q76 76 86 73Q85 84 76 89M79 101Q68 99 66 87Q77 90 79 101M82 105Q78 95 87 88Q90 99 82 105M90 115Q76 116 73 106Q85 105 90 115M96 118Q86 114 90 103Q99 110 96 118M105 124Q94 132 84 121Q96 118 105 124"/>
+</g></g>
+<path d="M27 50l2.5 8L37 60l-7.5 2-2.5 8-2.5-8L17 60l7.5-2ZM198 105l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#c1f685"/>
+</svg>
