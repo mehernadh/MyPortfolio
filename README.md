@@ -1,6 +1,8 @@
 # Karumuri Mehernadh
 
 This portfolio uses React 19, Vite 7 and a locally bundled DM Sans font. The production build renders the text to static HTML and mounts React for interaction. No API keys, mail server or database are required.
+<img width="1286" height="1125" alt="image" src="https://github.com/user-attachments/assets/731ed910-20ae-41a7-8bbe-3403e5f49a16" />
+
 
 ## Run locally
 
