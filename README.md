@@ -1,8 +1,10 @@
-<img width="1286" height="1125" alt="image" src="https://github.com/user-attachments/assets/56ea0550-7d3a-419d-9eeb-3860f6a8579c" /># Karumuri Mehernadh
+# Karumuri Mehernadh
 
 This portfolio uses React 19, Vite 7 and a locally bundled DM Sans font. The production build renders the text to static HTML and mounts React for interaction. No API keys, mail server or database are required.
+
 Link: https://mehernadh.netlify.app/
-<img width="1346" height="1125" alt="image" src="https://github.com/user-attachments/assets/b4a12fba-3298-4a4b-aadb-a3031ed53190" />
+
+<img width="859" height="409" alt="image" src="https://github.com/user-attachments/assets/ce9c9402-9070-428c-8911-15d40ddde2a1" />
 
 
 ## Run locally
